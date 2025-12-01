@@ -1,0 +1,11 @@
+import streamlit as st
+st.title("From Live To Life")
+st.header("Rayane chikor")
+st.write("Adem")
+st.write("Malak")
+st.write("Maroua")
+st.write("Ramy")
+st.write("Yanis")
+st.write("Feriel")
+st.write("Remzi")
+st.write("Anes")
